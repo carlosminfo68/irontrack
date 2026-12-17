@@ -229,12 +229,13 @@ export default function EntrenamientosPage() {
                       <p className="text-xs text-slate-500">Vel. media</p>
                     </div>
                   )}
-                  {act.elevacion_m > 0 && (
+                                      {Number(act.elevacion_m) > 0 && (
                     <div>
                       <p className="text-xl font-bold">{act.elevacion_m} m</p>
                       <p className="text-xs text-slate-500">Desnivel</p>
                     </div>
-                                      {Number(act.fc_max) > 0 && (
+                  )}
+                  {Number(act.fc_max) > 0 && (
                     <div>
                       <p className="text-xl font-bold">{act.fc_max}</p>
                       <p className="text-xs text-slate-500">FC máx</p>
@@ -257,8 +258,9 @@ export default function EntrenamientosPage() {
                       <p className="text-xl font-bold">{act.esfuerzo}</p>
                       <p className="text-xs text-slate-500">Esfuerzo</p>
                     </div>
+                  )}                
                   )}
-                  )}
+                  
                 </div>
               </div>
             ))}

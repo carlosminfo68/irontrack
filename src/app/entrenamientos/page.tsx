@@ -90,7 +90,7 @@ export default function EntrenamientosPage() {
   )
 
   const downloadCSV = () => {
-    const headers = ['Fecha', 'Tipo', 'Titulo', 'Distancia_km', 'Duracion_min', 'Velocidad_media_kmh', 'Elevacion_m', 'FC_media', 'Notas']
+        const headers = ['Fecha', 'Tipo', 'Titulo', 'Distancia_km', 'Duracion_min', 'Velocidad_media_kmh', 'Elevacion_m', 'FC_media', 'FC_max', 'Cadencia_media', 'Potencia_media_w', 'Esfuerzo', 'Notas']
     const rows = activities.map((a) => [
       a.fecha,
       a.tipo,
@@ -100,6 +100,10 @@ export default function EntrenamientosPage() {
       a.velocidad_media_kmh || '',
       a.elevacion_m || 0,
       a.fc_media || '',
+      a.fc_max || '',
+      a.cadencia_media || '',
+      a.potencia_media_w || '',
+      a.esfuerzo || '',
       `"${(a.notas || '').replace(/"/g, '""')}"`,
     ])
 

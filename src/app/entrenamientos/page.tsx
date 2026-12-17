@@ -258,15 +258,9 @@ export default function EntrenamientosPage() {
                       <p className="text-xl font-bold">{act.esfuerzo}</p>
                       <p className="text-xs text-slate-500">Esfuerzo</p>
                     </div>
-                  )}                
                   )}
-                  
                 </div>
               </div>
             ))}
-          </div>
-        )}
-      </div>
-    </div>
-  )
+          </div>  )
 }

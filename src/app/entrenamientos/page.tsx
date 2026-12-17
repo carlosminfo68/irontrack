@@ -234,6 +234,30 @@ export default function EntrenamientosPage() {
                       <p className="text-xl font-bold">{act.elevacion_m} m</p>
                       <p className="text-xs text-slate-500">Desnivel</p>
                     </div>
+                                      {Number(act.fc_max) > 0 && (
+                    <div>
+                      <p className="text-xl font-bold">{act.fc_max}</p>
+                      <p className="text-xs text-slate-500">FC máx</p>
+                    </div>
+                  )}
+                  {Number(act.cadencia_media) > 0 && (
+                    <div>
+                      <p className="text-xl font-bold">{act.cadencia_media}</p>
+                      <p className="text-xs text-slate-500">Cadencia</p>
+                    </div>
+                  )}
+                  {Number(act.potencia_media_w) > 0 && (
+                    <div>
+                      <p className="text-xl font-bold">{act.potencia_media_w} W</p>
+                      <p className="text-xs text-slate-500">Potencia</p>
+                    </div>
+                  )}
+                  {Number(act.esfuerzo) > 0 && (
+                    <div>
+                      <p className="text-xl font-bold">{act.esfuerzo}</p>
+                      <p className="text-xs text-slate-500">Esfuerzo</p>
+                    </div>
+                  )}
                   )}
                 </div>
               </div>

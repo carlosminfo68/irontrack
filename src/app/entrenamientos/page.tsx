@@ -262,5 +262,8 @@ export default function EntrenamientosPage() {
                 </div>
               </div>
             ))}
-          </div>  )
+        </div>
+      </div>
+    </div>
+  )
 }

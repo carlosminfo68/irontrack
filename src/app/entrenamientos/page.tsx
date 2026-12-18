@@ -253,7 +253,7 @@ export default function EntrenamientosPage() {
                       <p className="text-xs text-slate-500">Potencia</p>
                     </div>
                   )}
-                  {Number(act.esfuerzo) > 0 && (
+                                    {Number(act.esfuerzo) > 0 && (
                     <div>
                       <p className="text-xl font-bold">{act.esfuerzo}</p>
                       <p className="text-xs text-slate-500">Esfuerzo</p>
@@ -262,6 +262,7 @@ export default function EntrenamientosPage() {
                 </div>
               </div>
             ))}
+          </div>
         </div>
       </div>
     </div>

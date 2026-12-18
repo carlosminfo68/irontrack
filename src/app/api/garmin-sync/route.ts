@@ -4,7 +4,7 @@ import { createClient } from '@supabase/supabase-js'
 export const dynamic = 'force-dynamic'
 
 // El user_id de tu usuario en Supabase (lo sacamos de tu fila de prueba)
-const USER_ID = 'a62ad7ee-4ffb-44ab-a138-f29adf0d4d10'
+const USER_ID = 'a62ad7ee-4ffb-44ab-a138-f29adf0d4d10'git add .
 
 export async function GET() {
   try {
@@ -55,7 +55,7 @@ export async function GET() {
 
     const sleep = await sleepRes.json()
 
-    // 4. Transformar a los campos de tu tabla garmin_daily
+        // 4. Transformar a los campos de tu tabla garmin_daily
     const fila = {
       user_id: USER_ID,
       fecha: sleep.calendarDate,
@@ -64,13 +64,13 @@ export async function GET() {
       sueno_profundo_min: Math.round((sleep.deepSleepSeconds ?? 0) / 60),
       sueno_rem_min: Math.round((sleep.remSleepSeconds ?? 0) / 60),
       estres_medio: sleep.avgSleepStress ? Math.round(sleep.avgSleepStress) : null,
-      body_battery_cambio: null, // Garmin no lo trae en este endpoint
+      body_battery_cambio: null,
       fc_reposo: sleep.avgHeartRate ? Math.round(sleep.avgHeartRate) : null,
-      vfc_ms: null, // VFC viene en otro endpoint de HRV
+      vfc_ms: null,
       vfc_estado: null,
       spo2_medio: sleep.averageSpO2Value ?? null,
       respiracion_media: sleep.averageRespirationValue ?? null,
-      training_readiness: null, // viene en otro endpoint
+      training_readiness: null,
       training_status: null,
       endurance_score: null,
     }

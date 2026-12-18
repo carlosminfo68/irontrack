@@ -187,7 +187,7 @@ export default function EntrenamientosPage() {
         </div>
 
         {/* Lista */}
-        {filtered.length === 0 ? (
+                {filtered.length === 0 ? (
           <div className="text-center py-16 text-slate-400">
             <p className="text-xl mb-2">No se encontraron entrenamientos</p>
             <p>Prueba con otro filtro o sincroniza con Strava</p>
@@ -229,7 +229,7 @@ export default function EntrenamientosPage() {
                       <p className="text-xs text-slate-500">Vel. media</p>
                     </div>
                   )}
-                                      {Number(act.elevacion_m) > 0 && (
+                  {Number(act.elevacion_m) > 0 && (
                     <div>
                       <p className="text-xl font-bold">{act.elevacion_m} m</p>
                       <p className="text-xs text-slate-500">Desnivel</p>
@@ -253,7 +253,7 @@ export default function EntrenamientosPage() {
                       <p className="text-xs text-slate-500">Potencia</p>
                     </div>
                   )}
-                                    {Number(act.esfuerzo) > 0 && (
+                  {Number(act.esfuerzo) > 0 && (
                     <div>
                       <p className="text-xl font-bold">{act.esfuerzo}</p>
                       <p className="text-xs text-slate-500">Esfuerzo</p>
@@ -263,7 +263,7 @@ export default function EntrenamientosPage() {
               </div>
             ))}
           </div>
-        </div>
+        )}
       </div>
     </div>
   )

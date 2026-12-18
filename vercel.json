@@ -1,1 +1,1 @@
-{"crons":[{"path":"/api/garmin-sync","schedule":"0 8 * * *"}]}
+{"crons":[{"path":"/api/garmin-sync","schedule":"30 10 * * *"}]}

@@ -4,7 +4,7 @@ import { createClient } from '@supabase/supabase-js'
 export const dynamic = 'force-dynamic'
 
 // El user_id de tu usuario en Supabase (lo sacamos de tu fila de prueba)
-const USER_ID = 'a62ad7ee-4ffb-44ab-a138-f29adf0d4d10'git add .
+const USER_ID = 'a62ad7ee-4ffb-44ab-a138-f29adf0d4d10'
 
 export async function GET() {
   try {
